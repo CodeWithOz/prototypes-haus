@@ -52,7 +52,7 @@ const ABANDONED_PROTOTYPES = [
   },
   {
     name: 'GeldTrail',
-    epitaph: 'Bad performance; picked wrong tech stack.',
+    epitaph: 'Limited utility; software is not the real bottleneck.',
     decommissionedYear: 2026,
   },
   {

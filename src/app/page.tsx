@@ -87,9 +87,9 @@ const prototypes: (Prototype | AbandonedPrototype)[] = [
   {
     name: 'GeldTrail',
     description: 'Expense tracking app. Scan receipts and view analytics.',
-    url: 'https://geldtrail.prototypes.haus',
+    url: 'https://github.com/CodeWithOz/geldtrail',
     status: 'abandoned',
-    epitaph: 'Bad performance; picked wrong tech stack.',
+    epitaph: 'Limited utility; software is not the real bottleneck.',
     decommissionedYear: 2026,
   },
   {
